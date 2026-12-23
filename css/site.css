@@ -304,3 +304,18 @@ body.loaded .me{opacity:1;translate:0 0;scale:1}
   .thumbs{gap:6px}
   .meta{font-size:.78rem}
 }
+
+/* ---------- my products ---------- */
+.shorts-head.first{margin-top:0}
+.shorts-head{scroll-margin-top:90px}
+.strip{grid-auto-columns:clamp(250px,27vw,340px);margin-top:clamp(20px,4vh,40px)}
+.strip a{scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;padding-bottom:18px;transition:border-color .3s,background .3s}
+.strip a:hover{border-color:var(--cream);background:var(--card2)}
+.strip img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;border-bottom:1px solid var(--line)}
+.strip b,.strip span{display:block;padding:0 18px}
+.strip b{color:var(--cream);font-weight:600;margin-top:14px}
+.strip span{color:var(--mute);font-size:.88rem;line-height:1.5;margin-top:4px}
+#products .grid.two .card-shot{aspect-ratio:4/3}
+a:focus-visible,button:focus-visible,.strip:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+@media(max-width:820px){.strip{grid-auto-columns:78vw}}
+@media(min-width:1061px) and (max-width:1320px){#menu{gap:0}#menu a{letter-spacing:.06em;padding:8px 9px}}
